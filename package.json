@@ -1,6 +1,10 @@
 {
-  "name": "@farm/ui-design-system",
-  "version": "0.0.0",
+  "name": "@fesleep-microfrontend-platform/ui-design-system",
+  "version": "0.0.1",
+  "repository": "github:fesleep-microfrontend-platform/ui-design-system",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
@@ -8,16 +12,15 @@
     "watch": "ng build ui-design-system --watch --configuration development",
     "test": "ng test"
   },
-  "private": true,
   "packageManager": "npm@10.9.4",
-  "main": "dist/fesm2022/farm-ui-design-system.mjs",
-  "module": "dist/fesm2022/farm-ui-design-system.mjs",
-  "types": "dist/types/farm-ui-design-system.d.ts",
+  "main": "dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
+  "module": "dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
+  "types": "dist/types/fesleep-microfrontend-platform-ui-design-system.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/types/farm-ui-design-system.d.ts",
-      "esm2022": "./dist/fesm2022/farm-ui-design-system.mjs",
-      "default": "./dist/fesm2022/farm-ui-design-system.mjs"
+      "types": "./dist/types/fesleep-microfrontend-platform-ui-design-system.d.ts",
+      "esm2022": "./dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
+      "default": "./dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs"
     },
     "./styles/theme": "./dist/lib/styles/theme.scss",
     "./lib/styles/theme": "./dist/lib/styles/theme.scss"

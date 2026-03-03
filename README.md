@@ -82,6 +82,28 @@ Or use the package export:
 
 **Angular version** — Use an Angular version compatible with this library (e.g. Angular 21.x).
 
+## GitHub Packages
+
+This package is published to GitHub Packages under the scope `@fesleep-microfrontend-platform/ui-design-system`. The repo includes an `.npmrc` that points the scope at `https://npm.pkg.github.com` and uses **`GITHUB_TOKEN`** for auth (no token is stored in the file).
+
+### Publishing
+
+1. Build: `npm run build`
+2. Set a GitHub Personal Access Token (with `read:packages`, `write:packages`) as `GITHUB_TOKEN`.
+3. Run: `GITHUB_TOKEN=your_token npm publish`
+
+### Consuming from GitHub Packages
+
+In an app that installs `@fesleep-microfrontend-platform/ui-design-system` from the registry:
+
+1. Add the same scope and auth in that app’s `.npmrc` (or rely on a top-level one):
+   ```ini
+   @fesleep-microfrontend-platform:registry=https://npm.pkg.github.com
+   //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
+   ```
+2. Set `GITHUB_TOKEN` (e.g. in the environment or CI) to a token with `read:packages`.
+3. Run `npm install`; the dependency will resolve from GitHub Packages.
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:

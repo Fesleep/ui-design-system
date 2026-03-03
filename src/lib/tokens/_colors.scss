@@ -1,0 +1,74 @@
+// Color palette tokens
+
+// Base palette
+$color-white: #ffffff;
+$color-black: #020617;
+
+$color-primary-50: #ecfeff;
+$color-primary-100: #cffafe;
+$color-primary-200: #a5f3fc;
+$color-primary-300: #67e8f9;
+$color-primary-400: #22d3ee;
+$color-primary-500: #06b6d4;
+$color-primary-600: #0891b2;
+$color-primary-700: #0e7490;
+$color-primary-800: #155e75;
+$color-primary-900: #164e63;
+
+$color-neutral-50: #f9fafb;
+$color-neutral-100: #f3f4f6;
+$color-neutral-200: #e5e7eb;
+$color-neutral-300: #d1d5db;
+$color-neutral-400: #9ca3af;
+$color-neutral-500: #6b7280;
+$color-neutral-600: #4b5563;
+$color-neutral-700: #374151;
+$color-neutral-800: #1f2937;
+$color-neutral-900: #111827;
+
+$color-success-500: #22c55e;
+$color-warning-500: #eab308;
+$color-danger-500: #ef4444;
+
+// Semantic roles
+$color-bg-page: $color-neutral-50;
+$color-bg-surface: $color-white;
+$color-bg-subtle: $color-neutral-100;
+
+$color-border-subtle: $color-neutral-200;
+$color-border-strong: $color-neutral-300;
+
+$color-text-primary: $color-neutral-900;
+$color-text-secondary: $color-neutral-600;
+$color-text-muted: $color-neutral-500;
+$color-text-inverse: $color-white;
+
+$color-accent: $color-primary-600;
+$color-accent-soft: $color-primary-50;
+$color-accent-strong: $color-primary-700;
+
+$color-state-success: $color-success-500;
+$color-state-warning: $color-warning-500;
+$color-state-danger: $color-danger-500;
+
+// Dark theme semantic overrides
+$color-bg-page-dark: $color-neutral-900;
+$color-bg-surface-dark: $color-neutral-800;
+$color-bg-subtle-dark: $color-neutral-800;
+
+$color-border-subtle-dark: $color-neutral-600;
+$color-border-strong-dark: $color-neutral-500;
+
+$color-text-primary-dark: $color-neutral-50;
+$color-text-secondary-dark: $color-neutral-300;
+$color-text-muted-dark: $color-neutral-400;
+$color-text-inverse-dark: $color-neutral-900;
+
+$color-accent-dark: $color-primary-400;
+$color-accent-soft-dark: $color-primary-900;
+$color-accent-strong-dark: $color-primary-300;
+
+$color-state-success-dark: $color-success-500;
+$color-state-warning-dark: $color-warning-500;
+$color-state-danger-dark: $color-danger-500;
+

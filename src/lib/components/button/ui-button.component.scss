@@ -1,0 +1,81 @@
+@use '../../tokens/colors' as *;
+@use '../../tokens/spacing' as *;
+@use '../../tokens/elevation' as *;
+@use '../../styles/mixins' as *;
+
+:host {
+  display: inline-block;
+}
+
+.ui-button__inner {
+  @include interactive-base;
+
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: $space-2;
+  padding: $space-2 $space-4;
+  font-size: inherit;
+  font-weight: 500;
+  border-radius: $radius-md;
+  border-color: transparent;
+  background-color: var(--ui-color-accent);
+  color: var(--ui-color-text-inverse);
+  box-shadow: $elevation-1;
+
+  &:hover:not(:disabled) {
+    background-color: $color-accent-strong;
+  }
+
+  &:active:not(:disabled) {
+    transform: translateY(1px);
+    box-shadow: $elevation-0;
+  }
+}
+
+:host(.ui-button--secondary) .ui-button__inner {
+  background-color: $color-accent-soft;
+  color: $color-accent-strong;
+  border-color: $color-border-subtle;
+  box-shadow: $elevation-0;
+}
+
+:host(.ui-button--outline) .ui-button__inner {
+  background-color: transparent;
+  color: $color-accent-strong;
+  border-color: $color-border-strong;
+  box-shadow: $elevation-0;
+}
+
+:host(.ui-button--ghost) .ui-button__inner {
+  background-color: transparent;
+  color: $color-accent-strong;
+  border-color: transparent;
+  box-shadow: $elevation-0;
+}
+
+:host(.ui-button--sm) .ui-button__inner {
+  padding: $space-1 $space-3;
+  font-size: 0.875rem;
+}
+
+:host(.ui-button--lg) .ui-button__inner {
+  padding: $space-3 $space-5;
+  font-size: 1.0625rem;
+}
+
+.ui-button__spinner {
+  width: 1rem;
+  height: 1rem;
+  border-radius: 9999px;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: rgba(255, 255, 255, 1);
+  animation: ui-button-spin 0.7s linear infinite;
+}
+
+@keyframes ui-button-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+

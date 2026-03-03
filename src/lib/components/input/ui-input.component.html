@@ -1,0 +1,25 @@
+<label class="ui-input__label">
+  @if (label) {
+    <span class="ui-input__label-text">
+    {{ label }}
+    </span>
+  }
+  <input
+    class="ui-input__control"
+    [attr.type]="type"
+    [placeholder]="placeholder"
+    [disabled]="disabled"
+    [ngModel]="value"
+    (ngModelChange)="onValueChange($event)"
+  />
+</label>
+
+<div class="ui-input__meta">
+  @if (error) {
+    <span class="ui-input__error">{{ error }}</span>
+  }
+  @if (hint && !error) {
+    <span class="ui-input__hint">{{ hint }}</span>
+  }
+</div>
+

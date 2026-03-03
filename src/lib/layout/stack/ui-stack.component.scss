@@ -1,0 +1,66 @@
+@use '../../tokens/spacing' as *;
+
+:host {
+  display: block;
+}
+
+.ui-stack {
+  display: flex;
+}
+
+.ui-stack--column {
+  flex-direction: column;
+}
+
+.ui-stack--row {
+  flex-direction: row;
+}
+
+.ui-stack--gap-sm {
+  gap: $space-2;
+}
+
+.ui-stack--gap-md {
+  gap: $space-4;
+}
+
+.ui-stack--gap-lg {
+  gap: $space-6;
+}
+
+.ui-stack--align-start {
+  align-items: flex-start;
+}
+
+.ui-stack--align-center {
+  align-items: center;
+}
+
+.ui-stack--align-end {
+  align-items: flex-end;
+}
+
+.ui-stack--align-stretch {
+  align-items: stretch;
+}
+
+.ui-stack--justify-start {
+  justify-content: flex-start;
+}
+
+.ui-stack--justify-center {
+  justify-content: center;
+}
+
+.ui-stack--justify-end {
+  justify-content: flex-end;
+}
+
+.ui-stack--justify-between {
+  justify-content: space-between;
+}
+
+.ui-stack--justify-around {
+  justify-content: space-around;
+}
+

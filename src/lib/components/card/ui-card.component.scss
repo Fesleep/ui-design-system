@@ -1,0 +1,28 @@
+@use '../../tokens/colors' as *;
+@use '../../tokens/spacing' as *;
+@use '../../tokens/elevation' as *;
+
+:host {
+  display: block;
+}
+
+.ui-card__body {
+  background-color: var(--ui-color-bg-surface);
+  border-radius: $radius-lg;
+  padding: $space-4;
+  border: 1px solid $color-border-subtle;
+  box-shadow: $elevation-1;
+}
+
+:host(.ui-card--clickable) .ui-card__body {
+  cursor: pointer;
+  transition:
+    box-shadow 120ms ease-out,
+    transform 120ms ease-out;
+
+  &:hover {
+    box-shadow: $elevation-2;
+    transform: translateY(-1px);
+  }
+}
+

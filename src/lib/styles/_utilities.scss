@@ -1,0 +1,35 @@
+.u-flex {
+  display: flex;
+}
+
+.u-flex-column {
+  display: flex;
+  flex-direction: column;
+}
+
+.u-flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.u-full-width {
+  width: 100%;
+}
+
+.u-gap-sm {
+  gap: 0.5rem;
+}
+
+.u-gap-md {
+  gap: 1rem;
+}
+
+.u-gap-lg {
+  gap: 1.5rem;
+}
+
+.u-text-muted {
+  opacity: 0.8;
+}
+

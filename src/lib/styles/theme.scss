@@ -1,0 +1,77 @@
+@use "../tokens/colors" as *;
+@use "../tokens/typography" as *;
+@use "../tokens/spacing" as *;
+@use "../tokens/elevation" as *;
+@use "./reset";
+@use "./utilities";
+
+:root {
+  /* Color variables */
+  --ui-color-bg-page: #{$color-bg-page};
+  --ui-color-bg-surface: #{$color-bg-surface};
+  --ui-color-bg-subtle: #{$color-bg-subtle};
+
+  --ui-color-border-subtle: #{$color-border-subtle};
+  --ui-color-border-strong: #{$color-border-strong};
+
+  --ui-color-text-primary: #{$color-text-primary};
+  --ui-color-text-secondary: #{$color-text-secondary};
+  --ui-color-text-muted: #{$color-text-muted};
+  --ui-color-text-inverse: #{$color-text-inverse};
+
+  --ui-color-accent: #{$color-accent};
+  --ui-color-accent-soft: #{$color-accent-soft};
+  --ui-color-accent-strong: #{$color-accent-strong};
+
+  --ui-color-success: #{$color-state-success};
+  --ui-color-warning: #{$color-state-warning};
+  --ui-color-danger: #{$color-state-danger};
+
+  /* Spacing & radius */
+  --ui-space-1: #{$space-1};
+  --ui-space-2: #{$space-2};
+  --ui-space-3: #{$space-3};
+  --ui-space-4: #{$space-4};
+  --ui-space-5: #{$space-5};
+  --ui-space-6: #{$space-6};
+  --ui-space-8: #{$space-8};
+
+  --ui-radius-sm: #{$radius-sm};
+  --ui-radius-md: #{$radius-md};
+  --ui-radius-lg: #{$radius-lg};
+
+  /* Typography */
+  --ui-font-family-sans: #{$font-family-sans};
+  --ui-font-size-sm: #{$font-size-sm};
+  --ui-font-size-md: #{$font-size-md};
+  --ui-font-size-lg: #{$font-size-lg};
+}
+
+[data-theme="dark"] {
+  --ui-color-bg-page: #{$color-bg-page-dark};
+  --ui-color-bg-surface: #{$color-bg-surface-dark};
+  --ui-color-bg-subtle: #{$color-bg-subtle-dark};
+
+  --ui-color-border-subtle: #{$color-border-subtle-dark};
+  --ui-color-border-strong: #{$color-border-strong-dark};
+
+  --ui-color-text-primary: #{$color-text-primary-dark};
+  --ui-color-text-secondary: #{$color-text-secondary-dark};
+  --ui-color-text-muted: #{$color-text-muted-dark};
+  --ui-color-text-inverse: #{$color-text-inverse-dark};
+
+  --ui-color-accent: #{$color-accent-dark};
+  --ui-color-accent-soft: #{$color-accent-soft-dark};
+  --ui-color-accent-strong: #{$color-accent-strong-dark};
+
+  --ui-color-success: #{$color-state-success-dark};
+  --ui-color-warning: #{$color-state-warning-dark};
+  --ui-color-danger: #{$color-state-danger-dark};
+}
+
+body {
+  background-color: var(--ui-color-bg-page);
+  color: var(--ui-color-text-primary);
+  font-family: var(--ui-font-family-sans);
+}
+

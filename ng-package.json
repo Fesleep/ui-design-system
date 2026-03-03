@@ -1,0 +1,26 @@
+{
+  "$schema": "./node_modules/ng-packagr/ng-package.schema.json",
+  "dest": "./dist",
+  "inlineStyleLanguage": "scss",
+  "allowedNonPeerDependencies": [
+    "@angular/.*",
+    "rxjs",
+    "tslib"
+  ],
+  "lib": {
+    "entryFile": "src/lib/public-api.ts",
+    "styleIncludePaths": ["src/lib"]
+  },
+  "assets": [
+    {
+      "input": "src/lib/styles",
+      "glob": "**/*",
+      "output": "./lib/styles"
+    },
+    {
+      "input": "src/lib/tokens",
+      "glob": "**/*",
+      "output": "./lib/tokens"
+    }
+  ]
+}

@@ -28,7 +28,61 @@
           "defaultConfiguration": "production"
         }
       }
+    },
+    "storybook-host": {
+      "projectType": "application",
+      "root": "projects/storybook-host",
+      "sourceRoot": "projects/storybook-host/src",
+      "prefix": "app",
+      "architect": {
+        "build": {
+          "builder": "@angular-devkit/build-angular:application",
+          "options": {
+            "outputPath": "dist/storybook-host",
+            "index": "projects/storybook-host/src/index.html",
+            "browser": "projects/storybook-host/src/main.ts",
+            "polyfills": ["zone.js"],
+            "tsConfig": "projects/storybook-host/tsconfig.app.json",
+            "inlineStyleLanguage": "scss",
+            "assets": [],
+            "styles": ["projects/storybook-host/src/styles.scss", "src/lib/styles/theme.scss"],
+            "scripts": []
+          },
+          "configurations": {
+            "production": {},
+            "development": {}
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve": {
+          "builder": "@angular-devkit/build-angular:dev-server",
+          "configurations": {
+            "production": { "buildTarget": "storybook-host:build:production" },
+            "development": { "buildTarget": "storybook-host:build:development" }
+          },
+          "defaultConfiguration": "development"
+        },
+        "storybook": {
+          "builder": "@storybook/angular:start-storybook",
+          "options": {
+            "configDir": ".storybook",
+            "browserTarget": "storybook-host:build",
+            "tsConfig": "projects/storybook-host/tsconfig.app.json",
+            "port": 6006,
+            "compodoc": false
+          }
+        },
+        "build-storybook": {
+          "builder": "@storybook/angular:build-storybook",
+          "options": {
+            "configDir": ".storybook",
+            "browserTarget": "storybook-host:build",
+            "tsConfig": "projects/storybook-host/tsconfig.app.json",
+            "outputDir": "dist/storybook",
+            "compodoc": false
+          }
+        }
+      }
     }
-  },
-  "defaultProject": "ui-design-system"
+  }
 }

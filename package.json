@@ -1,23 +1,28 @@
 {
-  "name": "@farm/ui-design-system",
-  "version": "0.0.0",
+  "name": "@fesleep-microfrontend-platform/ui-design-system",
+  "version": "0.0.1",
+  "repository": "github:fesleep-microfrontend-platform/ui-design-system",
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
+  },
   "scripts": {
     "ng": "ng",
     "start": "ng serve",
     "build": "ng build ui-design-system",
     "watch": "ng build ui-design-system --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "storybook": "ng run storybook-host:storybook",
+    "build-storybook": "ng run storybook-host:build-storybook"
   },
-  "private": true,
   "packageManager": "npm@10.9.4",
-  "main": "dist/fesm2022/farm-ui-design-system.mjs",
-  "module": "dist/fesm2022/farm-ui-design-system.mjs",
-  "types": "dist/types/farm-ui-design-system.d.ts",
+  "main": "dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
+  "module": "dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
+  "types": "dist/types/fesleep-microfrontend-platform-ui-design-system.d.ts",
   "exports": {
     ".": {
-      "types": "./dist/types/farm-ui-design-system.d.ts",
-      "esm2022": "./dist/fesm2022/farm-ui-design-system.mjs",
-      "default": "./dist/fesm2022/farm-ui-design-system.mjs"
+      "types": "./dist/types/fesleep-microfrontend-platform-ui-design-system.d.ts",
+      "esm2022": "./dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
+      "default": "./dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs"
     },
     "./styles/theme": "./dist/lib/styles/theme.scss",
     "./lib/styles/theme": "./dist/lib/styles/theme.scss"
@@ -36,14 +41,19 @@
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
     "rxjs": "~7.8.0",
-    "tslib": "^2.3.0"
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^21.2.0",
     "@angular/cli": "^21.2.0",
     "@angular/compiler-cli": "^21.2.0",
+    "@storybook/angular": "^8.4.0",
+    "@storybook/addon-essentials": "^8.4.0",
+    "@storybook/blocks": "^8.4.0",
     "ng-packagr": "^21.2.0",
     "prettier": "^3.8.1",
+    "storybook": "^8.4.0",
     "typescript": "~5.9.2"
   }
 }

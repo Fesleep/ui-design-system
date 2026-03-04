@@ -82,6 +82,43 @@ Or use the package export:
 
 **Angular version** — Use an Angular version compatible with this library (e.g. Angular 21.x).
 
+## GitHub Packages
+
+This package is published to GitHub Packages under the scope `@fesleep-microfrontend-platform/ui-design-system`. Each repo’s `.npmrc` only sets the scope registry; **auth uses `npm login`** so no token is stored in the project.
+
+### One-time login (publish and install)
+
+From any directory, run:
+
+```bash
+npm login --registry=https://npm.pkg.github.com
+```
+
+- **Username:** your GitHub username  
+- **Password:** your GitHub Personal Access Token (PAT), not your account password  
+- **Email:** your email (any value is fine)
+
+npm stores the token in your user `~/.npmrc`. After this, you can publish and install without typing the token again.
+
+### Publishing
+
+1. Log in once (see above) if you haven’t.
+2. Build: `npm run build`
+3. Publish: `npm publish` (from this repo’s root)
+
+Your PAT needs `write:packages` (and `repo` if the repository is private).
+
+### Consuming from GitHub Packages
+
+In an app that depends on `@fesleep-microfrontend-platform/ui-design-system` from the registry:
+
+1. Ensure the app has an `.npmrc` with:  
+   `@fesleep-microfrontend-platform:registry=https://npm.pkg.github.com`
+2. Log in once with `npm login --registry=https://npm.pkg.github.com` (same as above; your user auth is reused).
+3. Run `npm install`; the dependency will resolve from GitHub Packages.
+
+For **CI**, use a PAT in the environment and add `//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}` to the project’s `.npmrc` (or use a CI secret and inject it there).
+
 ## Running unit tests
 
 To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:

@@ -84,25 +84,40 @@ Or use the package export:
 
 ## GitHub Packages
 
-This package is published to GitHub Packages under the scope `@fesleep-microfrontend-platform/ui-design-system`. The repo includes an `.npmrc` that points the scope at `https://npm.pkg.github.com` and uses **`GITHUB_TOKEN`** for auth (no token is stored in the file).
+This package is published to GitHub Packages under the scope `@fesleep-microfrontend-platform/ui-design-system`. Each repo’s `.npmrc` only sets the scope registry; **auth uses `npm login`** so no token is stored in the project.
+
+### One-time login (publish and install)
+
+From any directory, run:
+
+```bash
+npm login --registry=https://npm.pkg.github.com
+```
+
+- **Username:** your GitHub username  
+- **Password:** your GitHub Personal Access Token (PAT), not your account password  
+- **Email:** your email (any value is fine)
+
+npm stores the token in your user `~/.npmrc`. After this, you can publish and install without typing the token again.
 
 ### Publishing
 
-1. Build: `npm run build`
-2. Set a GitHub Personal Access Token (with `read:packages`, `write:packages`) as `GITHUB_TOKEN`.
-3. Run: `GITHUB_TOKEN=your_token npm publish`
+1. Log in once (see above) if you haven’t.
+2. Build: `npm run build`
+3. Publish: `npm publish` (from this repo’s root)
+
+Your PAT needs `write:packages` (and `repo` if the repository is private).
 
 ### Consuming from GitHub Packages
 
-In an app that installs `@fesleep-microfrontend-platform/ui-design-system` from the registry:
+In an app that depends on `@fesleep-microfrontend-platform/ui-design-system` from the registry:
 
-1. Add the same scope and auth in that app’s `.npmrc` (or rely on a top-level one):
-   ```ini
-   @fesleep-microfrontend-platform:registry=https://npm.pkg.github.com
-   //npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}
-   ```
-2. Set `GITHUB_TOKEN` (e.g. in the environment or CI) to a token with `read:packages`.
+1. Ensure the app has an `.npmrc` with:  
+   `@fesleep-microfrontend-platform:registry=https://npm.pkg.github.com`
+2. Log in once with `npm login --registry=https://npm.pkg.github.com` (same as above; your user auth is reused).
 3. Run `npm install`; the dependency will resolve from GitHub Packages.
+
+For **CI**, use a PAT in the environment and add `//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}` to the project’s `.npmrc` (or use a CI secret and inject it there).
 
 ## Running unit tests
 

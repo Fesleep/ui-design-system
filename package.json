@@ -10,7 +10,9 @@
     "start": "ng serve",
     "build": "ng build ui-design-system",
     "watch": "ng build ui-design-system --watch --configuration development",
-    "test": "ng test"
+    "test": "ng test",
+    "storybook": "ng run storybook-host:storybook",
+    "build-storybook": "ng run storybook-host:build-storybook"
   },
   "packageManager": "npm@10.9.4",
   "main": "dist/fesm2022/fesleep-microfrontend-platform-ui-design-system.mjs",
@@ -39,14 +41,19 @@
     "@angular/platform-browser": "^21.2.0",
     "@angular/router": "^21.2.0",
     "rxjs": "~7.8.0",
-    "tslib": "^2.3.0"
+    "tslib": "^2.3.0",
+    "zone.js": "~0.15.0"
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^21.2.0",
     "@angular/cli": "^21.2.0",
     "@angular/compiler-cli": "^21.2.0",
+    "@storybook/angular": "^8.4.0",
+    "@storybook/addon-essentials": "^8.4.0",
+    "@storybook/blocks": "^8.4.0",
     "ng-packagr": "^21.2.0",
     "prettier": "^3.8.1",
+    "storybook": "^8.4.0",
     "typescript": "~5.9.2"
   }
 }

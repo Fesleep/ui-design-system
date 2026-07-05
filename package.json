@@ -1,6 +1,6 @@
 {
   "name": "@fesleep-microfrontend-platform/ui-design-system",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "repository": "github:fesleep-microfrontend-platform/ui-design-system",
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"

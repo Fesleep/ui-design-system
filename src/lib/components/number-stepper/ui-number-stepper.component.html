@@ -1,0 +1,21 @@
+<button
+  type="button"
+  class="ui-number-stepper__button"
+  [disabled]="disabled || value <= min"
+  (click)="decrement()"
+  aria-label="Decrease quantity"
+>
+  &minus;
+</button>
+
+<span class="ui-number-stepper__value">{{ value }}</span>
+
+<button
+  type="button"
+  class="ui-number-stepper__button"
+  [disabled]="disabled || (max !== null && value >= max)"
+  (click)="increment()"
+  aria-label="Increase quantity"
+>
+  +
+</button>

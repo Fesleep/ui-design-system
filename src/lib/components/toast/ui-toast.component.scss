@@ -1,0 +1,47 @@
+@use '../../tokens/colors' as *;
+@use '../../tokens/spacing' as *;
+@use '../../tokens/elevation' as *;
+@use '../../tokens/typography' as *;
+
+:host {
+  display: contents;
+}
+
+.ui-toast {
+  @extend .text-body-sm;
+  position: fixed;
+  bottom: $space-6;
+  right: $space-6;
+  display: flex;
+  align-items: center;
+  gap: $space-3;
+  padding: $space-3 $space-4;
+  border-radius: $radius-md;
+  background-color: var(--ui-color-bg-surface);
+  color: var(--ui-color-text-primary);
+  box-shadow: $elevation-3;
+  border-left: 4px solid $color-accent;
+  z-index: 1100;
+}
+
+.ui-toast--success {
+  border-left-color: $color-state-success;
+}
+
+.ui-toast--warning {
+  border-left-color: $color-state-warning;
+}
+
+.ui-toast--danger {
+  border-left-color: $color-state-danger;
+}
+
+.ui-toast__dismiss {
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: $color-text-muted;
+  font-size: 1.25rem;
+  line-height: 1;
+  padding: 0;
+}

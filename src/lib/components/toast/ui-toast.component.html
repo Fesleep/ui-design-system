@@ -1,0 +1,20 @@
+@if (visible) {
+  <div
+    class="ui-toast"
+    [class.ui-toast--accent]="variant === 'accent'"
+    [class.ui-toast--success]="variant === 'success'"
+    [class.ui-toast--warning]="variant === 'warning'"
+    [class.ui-toast--danger]="variant === 'danger'"
+    role="status"
+  >
+    <span class="ui-toast__message">{{ message }}</span>
+    <button
+      type="button"
+      class="ui-toast__dismiss"
+      (click)="onDismiss()"
+      aria-label="Dismiss"
+    >
+      &times;
+    </button>
+  </div>
+}

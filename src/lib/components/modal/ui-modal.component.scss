@@ -1,0 +1,53 @@
+@use '../../tokens/colors' as *;
+@use '../../tokens/spacing' as *;
+@use '../../tokens/elevation' as *;
+@use '../../tokens/typography' as *;
+
+:host {
+  display: contents;
+}
+
+.ui-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  background-color: rgba(2, 6, 23, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: $space-4;
+  z-index: 1000;
+}
+
+.ui-modal__dialog {
+  background-color: var(--ui-color-bg-surface);
+  border-radius: $radius-lg;
+  box-shadow: $elevation-3;
+  padding: $space-6;
+  max-width: 28rem;
+  width: 100%;
+}
+
+.ui-modal__header {
+  margin-bottom: $space-4;
+}
+
+.ui-modal__title {
+  @extend .heading-3;
+  color: var(--ui-color-text-primary);
+  margin: 0;
+}
+
+.ui-modal__body {
+  color: var(--ui-color-text-secondary);
+}
+
+.ui-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: $space-2;
+  margin-top: $space-6;
+
+  &:empty {
+    display: none;
+  }
+}

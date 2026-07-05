@@ -5,7 +5,8 @@
   "allowedNonPeerDependencies": [
     "@angular/.*",
     "rxjs",
-    "tslib"
+    "tslib",
+    "zone.js"
   ],
   "lib": {
     "entryFile": "src/lib/public-api.ts",

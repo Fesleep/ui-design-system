@@ -1,0 +1,19 @@
+<button
+  type="button"
+  class="ui-pagination__button"
+  [disabled]="page <= 1"
+  (click)="goToPrevious()"
+>
+  Previous
+</button>
+
+<span class="ui-pagination__status">Page {{ page }} of {{ totalPages }}</span>
+
+<button
+  type="button"
+  class="ui-pagination__button"
+  [disabled]="page >= totalPages"
+  (click)="goToNext()"
+>
+  Next
+</button>

@@ -1,0 +1,35 @@
+@use '../../tokens/colors' as *;
+@use '../../tokens/spacing' as *;
+@use '../../styles/mixins' as *;
+
+:host {
+  display: inline-flex;
+  align-items: center;
+  gap: $space-2;
+}
+
+.ui-number-stepper__button {
+  @include interactive-base;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  background-color: var(--ui-color-bg-surface);
+  border-color: $color-border-subtle;
+  color: $color-text-secondary;
+  font-size: 1rem;
+  line-height: 1;
+  padding: 0;
+
+  &:hover:not(:disabled) {
+    border-color: $color-border-strong;
+    color: $color-text-primary;
+  }
+}
+
+.ui-number-stepper__value {
+  min-width: 1.5rem;
+  text-align: center;
+  color: var(--ui-color-text-primary);
+}
